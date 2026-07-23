@@ -1,0 +1,22 @@
+@import "tailwindcss";
+@source "../";
+
+:root {
+  --color-cream: #faf3e9;
+  --color-brown: #3d2b1f;
+  --color-terracotta: #c1663a;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-brown);
+  font-family: "Georgia", "Times New Roman", serif;
+}
+
+.font-body {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
